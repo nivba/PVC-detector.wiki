@@ -8,13 +8,13 @@
 ![image](https://user-images.githubusercontent.com/62094356/77769526-06fd0e00-7055-11ea-986f-506fb0905e73.png)
 
 
-**Pre-processing:**
+**Pre-processing (BLW removal and QRS detection) :**
 
 ![image](https://user-images.githubusercontent.com/62094356/77769122-76bec900-7054-11ea-9514-6c87b5f24c73.png)
 
 **features list:**
 
-(![image](https://user-images.githubusercontent.com/62094356/77768642-cea90000-7053-11ea-8034-966fd1571988.png))
+![image](https://user-images.githubusercontent.com/62094356/77768642-cea90000-7053-11ea-8034-966fd1571988.png)
 
 **Workflow:**
 
